@@ -1,0 +1,7763 @@
+[
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_125.jpg"
+    ],
+    "label": 0.8480804217007333
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_191.jpg"
+    ],
+    "label": 0.8554911327666453
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_224.jpg"
+    ],
+    "label": 0.3886163309358075
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_071.jpg"
+    ],
+    "label": 0.6924554877571206
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_284.jpg"
+    ],
+    "label": 0.7258036878878947
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_018.jpg"
+    ],
+    "label": 0.5516519759453322
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_019.jpg"
+    ],
+    "label": 0.44790202013144365
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_237.jpg"
+    ],
+    "label": 0.7406251100197191
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_091.jpg"
+    ],
+    "label": 0.5183037758145581
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_202.jpg"
+    ],
+    "label": 0.5405359092350742
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_053.jpg"
+    ],
+    "label": 0.8851339772530736
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_249.jpg"
+    ],
+    "label": 0.6887501321127747
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_124.jpg"
+    ],
+    "label": 0.8110268659256132
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_173.jpg"
+    ],
+    "label": 0.39973239764606555
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_061.jpg"
+    ],
+    "label": 0.5738841093658483
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_162.jpg"
+    ],
+    "label": 0.6998661988230328
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_061.jpg"
+    ],
+    "label": 0.3330359973845173
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_044.jpg"
+    ],
+    "label": 0.7258036878878947
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_080.jpg"
+    ],
+    "label": 0.49236628697247575
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_265.jpg"
+    ],
+    "label": 0.6442858652717425
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_285.jpg"
+    ],
+    "label": 0.41825917542223573
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_030.jpg"
+    ],
+    "label": 0.5331251981691622
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_115.jpg"
+    ],
+    "label": 0.9962946445784338
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_207.jpg"
+    ],
+    "label": 0.8406697104120415
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_278.jpg"
+    ],
+    "label": 0.266339597122969
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_121.jpg"
+    ],
+    "label": 0.6887501321127747
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_255.jpg"
+    ],
+    "label": 0.5034823536827339
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_087.jpg"
+    ],
+    "label": 0.44790202013144365
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_205.jpg"
+    ],
+    "label": 0.4219645310665816
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_132.jpg"
+    ],
+    "label": 0.5442412648794202
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_201.jpg"
+    ],
+    "label": 0.6813394210468626
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_282.jpg"
+    ],
+    "label": 0.484955575683784
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_120.jpg"
+    ],
+    "label": 0.5924108873647982
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_039.jpg"
+    ],
+    "label": 0.6072323094966224
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_130.jpg"
+    ],
+    "label": 0.44790202013144365
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_006.jpg"
+    ],
+    "label": 0.3219199306742592
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_259.jpg"
+    ],
+    "label": 0.2737503081888812
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_142.jpg"
+    ],
+    "label": 0.4775448646178719
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_022.jpg"
+    ],
+    "label": 0.31821457502991335
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_014.jpg"
+    ],
+    "label": 0.43308059777683966
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_111.jpg"
+    ],
+    "label": 0.3923216865801534
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_154.jpg"
+    ],
+    "label": 0.8184375769915254
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_242.jpg"
+    ],
+    "label": 0.8295536437017835
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_090.jpg"
+    ],
+    "label": 0.8703125551212494
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_206.jpg"
+    ],
+    "label": 0.47013415355195975
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_275.jpg"
+    ],
+    "label": 0.8073215102812673
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_215.jpg"
+    ],
+    "label": 0.5034823536827339
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_083.jpg"
+    ],
+    "label": 0.510893064748646
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_298.jpg"
+    ],
+    "label": 0.2070539079273329
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_099.jpg"
+    ],
+    "label": 0.7369197545981527
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_209.jpg"
+    ],
+    "label": 0.8332589993461293
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_189.jpg"
+    ],
+    "label": 0.22928604134784897
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_100.jpg"
+    ],
+    "label": 0.2626342414786231
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_013.jpg"
+    ],
+    "label": 0.19223248579550856
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_225.jpg"
+    ],
+    "label": 0.13665215224421834
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_079.jpg"
+    ],
+    "label": 0.7369197545981527
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_087.jpg"
+    ],
+    "label": 0.6146430207853143
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_073.jpg"
+    ],
+    "label": 0.4960716423940421
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_011.jpg"
+    ],
+    "label": 0.7850893768607512
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_188.jpg"
+    ],
+    "label": 0.9555357331589678
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_029.jpg"
+    ],
+    "label": 0.6109376651409684
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_276.jpg"
+    ],
+    "label": 0.522009131458904
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_049.jpg"
+    ],
+    "label": 0.5850001760761064
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_105.jpg"
+    ],
+    "label": 0.2255806859262827
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_156.jpg"
+    ],
+    "label": 0.6220537318512265
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_011.jpg"
+    ],
+    "label": 0.44049130884275184
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_005.jpg"
+    ],
+    "label": 0.7406251100197191
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_029.jpg"
+    ],
+    "label": 0.7146876211776367
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_191.jpg"
+    ],
+    "label": 0.6702233543366045
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_122.jpg"
+    ],
+    "label": 0.6776340654025167
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_135.jpg"
+    ],
+    "label": 0.8295536437017835
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_293.jpg"
+    ],
+    "label": 0.6887501321127747
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_177.jpg"
+    ],
+    "label": 0.8406697104120415
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_170.jpg"
+    ],
+    "label": 0.7962054435710092
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_289.jpg"
+    ],
+    "label": 0.5034823536827339
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_059.jpg"
+    ],
+    "label": 0.7146876211776367
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_001.jpg"
+    ],
+    "label": 0.303393152898089
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_162.jpg"
+    ],
+    "label": 0.7776786657948391
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_181.jpg"
+    ],
+    "label": 0.43678595342118554
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_047.jpg"
+    ],
+    "label": 0.7702679547289268
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_249.jpg"
+    ],
+    "label": 0.5998215984307104
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_122.jpg"
+    ],
+    "label": 0.29598244160939724
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_001.jpg"
+    ],
+    "label": 0.8517857771222995
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_240.jpg"
+    ],
+    "label": 0.5145984203929919
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_195.jpg"
+    ],
+    "label": 0.09959859646909831
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_229.jpg"
+    ],
+    "label": 0.5516519759453322
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_188.jpg"
+    ],
+    "label": 0.3552681308050334
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_025.jpg"
+    ],
+    "label": 0.9073661106735899
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_166.jpg"
+    ],
+    "label": 0.6516965763376548
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_152.jpg"
+    ],
+    "label": 0.7480358213084108
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_190.jpg"
+    ],
+    "label": 0.6850447764684289
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_081.jpg"
+    ],
+    "label": 0.6109376651409684
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_295.jpg"
+    ],
+    "label": 0.499776998038388
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_044.jpg"
+    ],
+    "label": 0.7999107992153552
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_218.jpg"
+    ],
+    "label": 0.6479912209160884
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_101.jpg"
+    ],
+    "label": 0.8332589993461293
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_168.jpg"
+    ],
+    "label": 0.8999553996076776
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_286.jpg"
+    ],
+    "label": 0.2996877972537431
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_284.jpg"
+    ],
+    "label": 0.6776340654025167
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_009.jpg"
+    ],
+    "label": 0.6739287097581708
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_217.jpg"
+    ],
+    "label": 0.510893064748646
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_123.jpg"
+    ],
+    "label": 0.40714310871197773
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_047.jpg"
+    ],
+    "label": 0.5850001760761064
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_006.jpg"
+    ],
+    "label": 0.23669675263654075
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_004.jpg"
+    ],
+    "label": 0.5145984203929919
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_181.jpg"
+    ],
+    "label": 0.2700449527673149
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_155.jpg"
+    ],
+    "label": 0.5331251981691622
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_188.jpg"
+    ],
+    "label": 0.21075926357167876
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_279.jpg"
+    ],
+    "label": 0.8036161548597012
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_095.jpg"
+    ],
+    "label": 0.6961608431786869
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_181.jpg"
+    ],
+    "label": 0.6146430207853143
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_012.jpg"
+    ],
+    "label": 0.4664287979076139
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_101.jpg"
+    ],
+    "label": 0.5664733982999363
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_005.jpg"
+    ],
+    "label": 0.5887055317204524
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_284.jpg"
+    ],
+    "label": 0.4293752421324938
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_232.jpg"
+    ],
+    "label": 0.8184375769915254
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_297.jpg"
+    ],
+    "label": 0.49236628697247575
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_061.jpg"
+    ],
+    "label": 0.4775448646178719
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_151.jpg"
+    ],
+    "label": 0.6776340654025167
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_156.jpg"
+    ],
+    "label": 0.44049130884275184
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_250.jpg"
+    ],
+    "label": 0.5627680426555903
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_296.jpg"
+    ],
+    "label": 0.7480358213084108
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_133.jpg"
+    ],
+    "label": 0.7220983322435489
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_181.jpg"
+    ],
+    "label": 0.5294198425248162
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_215.jpg"
+    ],
+    "label": 0.40714310871197773
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_113.jpg"
+    ],
+    "label": 0.19593784121707483
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_172.jpg"
+    ],
+    "label": 0.7146876211776367
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_027.jpg"
+    ],
+    "label": 0.6702233543366045
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_155.jpg"
+    ],
+    "label": 0.5442412648794202
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_004.jpg"
+    ],
+    "label": 0.6183483762068805
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_256.jpg"
+    ],
+    "label": 0.8999553996076776
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_257.jpg"
+    ],
+    "label": 0.5145984203929919
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_236.jpg"
+    ],
+    "label": 0.8221429326358712
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_255.jpg"
+    ],
+    "label": 0.6479912209160884
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_160.jpg"
+    ],
+    "label": 0.6998661988230328
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_150.jpg"
+    ],
+    "label": 0.7220983322435489
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_201.jpg"
+    ],
+    "label": 0.3256252863186051
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_096.jpg"
+    ],
+    "label": 0.2885717305434851
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_023.jpg"
+    ],
+    "label": 0.46272344226326795
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_042.jpg"
+    ],
+    "label": 0.5887055317204524
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_065.jpg"
+    ],
+    "label": 1.0
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_250.jpg"
+    ],
+    "label": 0.8295536437017835
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_103.jpg"
+    ],
+    "label": 0.7258036878878947
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_227.jpg"
+    ],
+    "label": 0.3700895531596373
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_021.jpg"
+    ],
+    "label": 0.4108484643563236
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_145.jpg"
+    ],
+    "label": 0.5183037758145581
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_158.jpg"
+    ],
+    "label": 0.2033485525057666
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_084.jpg"
+    ],
+    "label": 0.6516965763376548
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_149.jpg"
+    ],
+    "label": 0.3849109752914616
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_062.jpg"
+    ],
+    "label": 0.5294198425248162
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_144.jpg"
+    ],
+    "label": 0.9147768219622816
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_128.jpg"
+    ],
+    "label": 0.499776998038388
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_204.jpg"
+    ],
+    "label": 0.5183037758145581
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_176.jpg"
+    ],
+    "label": 0.7109822655332909
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_144.jpg"
+    ],
+    "label": 0.4293752421324938
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_101.jpg"
+    ],
+    "label": 0.18482177450681678
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_206.jpg"
+    ],
+    "label": 0.7628572434402351
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_135.jpg"
+    ],
+    "label": 0.10700930753501048
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_075.jpg"
+    ],
+    "label": 0.2033485525057666
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_080.jpg"
+    ],
+    "label": 0.5924108873647982
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_043.jpg"
+    ],
+    "label": 0.37379490858120357
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_160.jpg"
+    ],
+    "label": 0.536830553813508
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_008.jpg"
+    ],
+    "label": 0.8443750660563873
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_211.jpg"
+    ],
+    "label": 0.5590626872340241
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_266.jpg"
+    ],
+    "label": 0.8740179105428156
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_127.jpg"
+    ],
+    "label": 0.6887501321127747
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_134.jpg"
+    ],
+    "label": 0.2700449527673149
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_270.jpg"
+    ],
+    "label": 0.3404467084504294
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_283.jpg"
+    ],
+    "label": 0.8443750660563873
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_163.jpg"
+    ],
+    "label": 0.2070539079273329
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_011.jpg"
+    ],
+    "label": 0.6109376651409684
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_077.jpg"
+    ],
+    "label": 0.8120878461045034
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_171.jpg"
+    ],
+    "label": 0.25102249254765613
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_230.jpg"
+    ],
+    "label": 0.5123406025577261
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_278.jpg"
+    ],
+    "label": 0.08962013075781121
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_016.jpg"
+    ],
+    "label": 0.34325241379320426
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_181.jpg"
+    ],
+    "label": 0.4815972955501367
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_003.jpg"
+    ],
+    "label": 0.6506854840918789
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_030.jpg"
+    ],
+    "label": 0.6314709172121354
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_147.jpg"
+    ],
+    "label": 0.27407997302612785
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_152.jpg"
+    ],
+    "label": 0.3932102876805372
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_020.jpg"
+    ],
+    "label": 0.17032131165273368
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_019.jpg"
+    ],
+    "label": 0.7506012320893244
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_114.jpg"
+    ],
+    "label": 0.7736587123450166
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_039.jpg"
+    ],
+    "label": 0.2779228864020765
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_215.jpg"
+    ],
+    "label": 0.5469268229412644
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_269.jpg"
+    ],
+    "label": 0.815930759480452
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_177.jpg"
+    ],
+    "label": 0.7198579250817349
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_027.jpg"
+    ],
+    "label": 0.4815972955501367
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_200.jpg"
+    ],
+    "label": 0.79287327922476
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_184.jpg"
+    ],
+    "label": 0.6314709172121354
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_244.jpg"
+    ],
+    "label": 0.45853981507166486
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_182.jpg"
+    ],
+    "label": 0.7890303658488114
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_014.jpg"
+    ],
+    "label": 0.20490753203627182
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_180.jpg"
+    ],
+    "label": 0.19722170528437447
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_247.jpg"
+    ],
+    "label": 0.2587083192995535
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_041.jpg"
+    ],
+    "label": 0.6852717046981968
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_083.jpg"
+    ],
+    "label": 0.3048232800337174
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_208.jpg"
+    ],
+    "label": 0.28176579977802524
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_140.jpg"
+    ],
+    "label": 0.34325241379320426
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_116.jpg"
+    ],
+    "label": 0.815930759480452
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_288.jpg"
+    ],
+    "label": 0.48928312230203397
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_193.jpg"
+    ],
+    "label": 0.370152807424845
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_243.jpg"
+    ],
+    "label": 0.3970532010564859
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_220.jpg"
+    ],
+    "label": 0.8466740667108212
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_272.jpg"
+    ],
+    "label": 0.35093824054510164
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_095.jpg"
+    ],
+    "label": 0.6506854840918789
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_268.jpg"
+    ],
+    "label": 0.3624669806729477
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_227.jpg"
+    ],
+    "label": 0.5430839095653156
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_261.jpg"
+    ],
+    "label": 0.7544441454652732
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_150.jpg"
+    ],
+    "label": 0.7390724919614784
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_144.jpg"
+    ],
+    "label": 0.7429154053374271
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_180.jpg"
+    ],
+    "label": 0.5853559567007512
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_251.jpg"
+    ],
+    "label": 0.7121720983298375
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_259.jpg"
+    ],
+    "label": 0.2625512326755022
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_130.jpg"
+    ],
+    "label": 0.550769736317213
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_040.jpg"
+    ],
+    "label": 0.7467583187133757
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_189.jpg"
+    ],
+    "label": 0.6391567439640328
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_032.jpg"
+    ],
+    "label": 0.23565083904386133
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_084.jpg"
+    ],
+    "label": 0.7813445390969139
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_123.jpg"
+    ],
+    "label": 0.612256350332392
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_054.jpg"
+    ],
+    "label": 0.7352295785855296
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_143.jpg"
+    ],
+    "label": 0.6353138305880841
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_084.jpg"
+    ],
+    "label": 0.8197736728564008
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_056.jpg"
+    ],
+    "label": 0.308666193409666
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_281.jpg"
+    ],
+    "label": 0.6391567439640328
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_031.jpg"
+    ],
+    "label": 0.6506854840918789
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_112.jpg"
+    ],
+    "label": 0.7198579250817349
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_281.jpg"
+    ],
+    "label": 0.2164362721641179
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_247.jpg"
+    ],
+    "label": 0.8389882397361442
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_251.jpg"
+    ],
+    "label": 0.612256350332392
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_298.jpg"
+    ],
+    "label": 0.669900051194402
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_290.jpg"
+    ],
+    "label": 0.5699843031969565
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_283.jpg"
+    ],
+    "label": 0.23949375241981002
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_120.jpg"
+    ],
+    "label": 0.40858194118433194
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_000.jpg"
+    ],
+    "label": 0.6814287913222481
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_115.jpg"
+    ],
+    "label": 0.3778386341767424
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_224.jpg"
+    ],
+    "label": 0.4470110749438188
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_162.jpg"
+    ],
+    "label": 0.7736587123450166
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_095.jpg"
+    ],
+    "label": 0.6468425707159302
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_038.jpg"
+    ],
+    "label": 0.24333666579575872
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_297.jpg"
+    ],
+    "label": 0.22796501229196395
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_255.jpg"
+    ],
+    "label": 0.6429996573399815
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_090.jpg"
+    ],
+    "label": 0.7006433582019914
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_042.jpg"
+    ],
+    "label": 0.9081606807260003
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_245.jpg"
+    ],
+    "label": 0.6737429645703507
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_139.jpg"
+    ],
+    "label": 0.37399572080079374
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_199.jpg"
+    ],
+    "label": 0.5699843031969565
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_089.jpg"
+    ],
+    "label": 0.45085398831976753
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_102.jpg"
+    ],
+    "label": 0.9273752476057437
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_246.jpg"
+    ],
+    "label": 0.3932102876805372
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_180.jpg"
+    ],
+    "label": 0.41242485456028066
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_111.jpg"
+    ],
+    "label": 0.6506854840918789
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_059.jpg"
+    ],
+    "label": 0.6199421770842893
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_233.jpg"
+    ],
+    "label": 0.731386665209581
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_173.jpg"
+    ],
+    "label": 0.804402019352606
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_235.jpg"
+    ],
+    "label": 0.3893673743045885
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_036.jpg"
+    ],
+    "label": 0.5584555630691104
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_154.jpg"
+    ],
+    "label": 0.7659728855931192
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_162.jpg"
+    ],
+    "label": 0.16647839827678498
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_053.jpg"
+    ],
+    "label": 0.6276280038361868
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_289.jpg"
+    ],
+    "label": 0.731386665209581
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_120.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_251.jpg"
+    ],
+    "label": 0.6891146180741453
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_199.jpg"
+    ],
+    "label": 0.6929575314500941
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_171.jpg"
+    ],
+    "label": 0.669900051194402
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_074.jpg"
+    ],
+    "label": 0.6199421770842893
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_278.jpg"
+    ],
+    "label": 0.27023705965017913
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_055.jpg"
+    ],
+    "label": 0.45853981507166486
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_280.jpg"
+    ],
+    "label": 0.2625512326755022
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_171.jpg"
+    ],
+    "label": 0.047348083399596015
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_029.jpg"
+    ],
+    "label": 0.6968004448260428
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_298.jpg"
+    ],
+    "label": 0.7736587123450166
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_232.jpg"
+    ],
+    "label": 0.2548654059236048
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_054.jpg"
+    ],
+    "label": 0.48928312230203397
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_093.jpg"
+    ],
+    "label": 0.5238693426855722
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_277.jpg"
+    ],
+    "label": 0.28176579977802524
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_170.jpg"
+    ],
+    "label": 0.7582870588412218
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_010.jpg"
+    ],
+    "label": 0.6314709172121354
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_205.jpg"
+    ],
+    "label": 0.35093824054510164
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_234.jpg"
+    ],
+    "label": 0.23949375241981002
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_100.jpg"
+    ],
+    "label": 0.8697315469665134
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_249.jpg"
+    ],
+    "label": 0.22796501229196395
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_138.jpg"
+    ],
+    "label": 0.7775016257209653
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_290.jpg"
+    ],
+    "label": 0.4815972955501367
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_239.jpg"
+    ],
+    "label": 0.20875044541222051
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_001.jpg"
+    ],
+    "label": 0.5815130433248026
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_029.jpg"
+    ],
+    "label": 0.8005591059766574
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_187.jpg"
+    ],
+    "label": 0.3970532010564859
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_044.jpg"
+    ],
+    "label": 0.40858194118433194
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_211.jpg"
+    ],
+    "label": 0.6199421770842893
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_194.jpg"
+    ],
+    "label": 0.6929575314500941
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_250.jpg"
+    ],
+    "label": 0.6583713110665559
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_282.jpg"
+    ],
+    "label": 0.48928312230203397
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_081.jpg"
+    ],
+    "label": 0.5469268229412644
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_198.jpg"
+    ],
+    "label": 0.2894516265299226
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_117.jpg"
+    ],
+    "label": 0.7659728855931192
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_008.jpg"
+    ],
+    "label": 0.27407997302612785
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_070.jpg"
+    ],
+    "label": 0.5584555630691104
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_084.jpg"
+    ],
+    "label": 0.35093824054510164
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_240.jpg"
+    ],
+    "label": 0.20106461866032316
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_160.jpg"
+    ],
+    "label": 0.4700685554222906
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_285.jpg"
+    ],
+    "label": 0.2894516265299226
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_189.jpg"
+    ],
+    "label": 0.6391567439640328
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_207.jpg"
+    ],
+    "label": 0.5622984764450591
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_182.jpg"
+    ],
+    "label": 0.7160150117057862
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_091.jpg"
+    ],
+    "label": 0.1280492645172981
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_079.jpg"
+    ],
+    "label": 0.43548233481597276
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_087.jpg"
+    ],
+    "label": 0.40858194118433194
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_060.jpg"
+    ],
+    "label": 0.20490753203627182
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_132.jpg"
+    ],
+    "label": 0.5815130433248026
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_289.jpg"
+    ],
+    "label": 0.5661413898210078
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_207.jpg"
+    ],
+    "label": 0.2663941460514509
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_107.jpg"
+    ],
+    "label": 0.6045705235804946
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_172.jpg"
+    ],
+    "label": 0.7775016257209653
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_033.jpg"
+    ],
+    "label": 0.5622984764450591
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_009.jpg"
+    ],
+    "label": 0.6968004448260428
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_135.jpg"
+    ],
+    "label": 0.44316816156787014
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_112.jpg"
+    ],
+    "label": 0.8274594996082981
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_059.jpg"
+    ],
+    "label": 0.8543598934627187
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_161.jpg"
+    ],
+    "label": 0.358624067296999
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_287.jpg"
+    ],
+    "label": 0.7736587123450166
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_284.jpg"
+    ],
+    "label": 0.8005591059766574
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_055.jpg"
+    ],
+    "label": 0.7544441454652732
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_248.jpg"
+    ],
+    "label": 0.7467583187133757
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_047.jpg"
+    ],
+    "label": 0.8466740667108212
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_194.jpg"
+    ],
+    "label": 0.2164362721641179
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_130.jpg"
+    ],
+    "label": 0.7621299722171705
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_154.jpg"
+    ],
+    "label": 0.7967161926007087
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_205.jpg"
+    ],
+    "label": 0.8697315469665134
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_167.jpg"
+    ],
+    "label": 0.6199421770842893
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_248.jpg"
+    ],
+    "label": 0.24333666579575872
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_109.jpg"
+    ],
+    "label": 0.6814287913222481
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_264.jpg"
+    ],
+    "label": 0.3932102876805372
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_294.jpg"
+    ],
+    "label": 0.6737429645703507
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_221.jpg"
+    ],
+    "label": 0.2663941460514509
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_130.jpg"
+    ],
+    "label": 0.3893673743045885
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_201.jpg"
+    ],
+    "label": 0.6583713110665559
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_252.jpg"
+    ],
+    "label": 0.6199421770842893
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_269.jpg"
+    ],
+    "label": 0.9235323342297951
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_283.jpg"
+    ],
+    "label": 0.7890303658488114
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_017.jpg"
+    ],
+    "label": 0.8543598934627187
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_103.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_091.jpg"
+    ],
+    "label": 0.7506012320893244
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_189.jpg"
+    ],
+    "label": 0.19722170528437447
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_185.jpg"
+    ],
+    "label": 0.669900051194402
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_155.jpg"
+    ],
+    "label": 0.5008118624298801
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_107.jpg"
+    ],
+    "label": 0.5546126496931617
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_154.jpg"
+    ],
+    "label": 0.6737429645703507
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_278.jpg"
+    ],
+    "label": 0.08577721738186252
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_256.jpg"
+    ],
+    "label": 0.11267761101350335
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_250.jpg"
+    ],
+    "label": 0.7390724919614784
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_091.jpg"
+    ],
+    "label": 0.815930759480452
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_287.jpg"
+    ],
+    "label": 0.2932945399058713
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_206.jpg"
+    ],
+    "label": 0.6891146180741453
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_058.jpg"
+    ],
+    "label": 0.1587925715248876
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_254.jpg"
+    ],
+    "label": 0.6429996573399815
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_086.jpg"
+    ],
+    "label": 0.6583713110665559
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_023.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_087.jpg"
+    ],
+    "label": 0.7467583187133757
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_169.jpg"
+    ],
+    "label": 0.7621299722171705
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_128.jpg"
+    ],
+    "label": 0.1242063511413494
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_276.jpg"
+    ],
+    "label": 0.07424847703123684
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_048.jpg"
+    ],
+    "label": 0.3816815475526911
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_241.jpg"
+    ],
+    "label": 0.22796501229196395
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_202.jpg"
+    ],
+    "label": 0.5200264293096235
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_290.jpg"
+    ],
+    "label": 0.17800713840463103
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_029.jpg"
+    ],
+    "label": 0.16647839827678498
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_271.jpg"
+    ],
+    "label": 0.8120878461045034
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_028.jpg"
+    ],
+    "label": 0.6468425707159302
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_053.jpg"
+    ],
+    "label": 0.3778386341767424
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_186.jpg"
+    ],
+    "label": 0.6545283976906072
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_027.jpg"
+    ],
+    "label": 0.37399572080079374
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_086.jpg"
+    ],
+    "label": 0.2587083192995535
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_200.jpg"
+    ],
+    "label": 0.7698157989690678
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_262.jpg"
+    ],
+    "label": 0.23949375241981002
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_030.jpg"
+    ],
+    "label": 0.40858194118433194
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_127.jpg"
+    ],
+    "label": 0.13573509126919547
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_203.jpg"
+    ],
+    "label": 0.4162677679362293
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_067.jpg"
+    ],
+    "label": 0.49696894905393135
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_037.jpg"
+    ],
+    "label": 0.6737429645703507
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_012.jpg"
+    ],
+    "label": 0.5853559567007512
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_047.jpg"
+    ],
+    "label": 0.7006433582019914
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_275.jpg"
+    ],
+    "label": 0.804402019352606
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_069.jpg"
+    ],
+    "label": 0.7621299722171705
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_152.jpg"
+    ],
+    "label": 0.7544441454652732
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_092.jpg"
+    ],
+    "label": 0.8005591059766574
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_233.jpg"
+    ],
+    "label": 0.3470953271691529
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_126.jpg"
+    ],
+    "label": 0.6737429645703507
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_277.jpg"
+    ],
+    "label": 0.308666193409666
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_251.jpg"
+    ],
+    "label": 0.5392409961893669
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_102.jpg"
+    ],
+    "label": 0.7775016257209653
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_079.jpg"
+    ],
+    "label": 0.6276280038361868
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_197.jpg"
+    ],
+    "label": 0.7544441454652732
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_086.jpg"
+    ],
+    "label": 0.23949375241981002
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_169.jpg"
+    ],
+    "label": 0.5084976891817774
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_164.jpg"
+    ],
+    "label": 0.6276280038361868
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_020.jpg"
+    ],
+    "label": 0.7698157989690678
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_233.jpg"
+    ],
+    "label": 0.48928312230203397
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_223.jpg"
+    ],
+    "label": 0.5353980828134183
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_099.jpg"
+    ],
+    "label": 0.7544441454652732
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_283.jpg"
+    ],
+    "label": 0.1895358785324771
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_208.jpg"
+    ],
+    "label": 0.7160150117057862
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_052.jpg"
+    ],
+    "label": 0.6506854840918789
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_245.jpg"
+    ],
+    "label": 0.7121720983298375
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_274.jpg"
+    ],
+    "label": 0.8082449327285547
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_098.jpg"
+    ],
+    "label": 0.6660571378184533
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_237.jpg"
+    ],
+    "label": 0.15110674477299021
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_092.jpg"
+    ],
+    "label": 0.669900051194402
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_074.jpg"
+    ],
+    "label": 0.8966319405981542
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_004.jpg"
+    ],
+    "label": 0.7890303658488114
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_166.jpg"
+    ],
+    "label": 0.42395359468812666
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_079.jpg"
+    ],
+    "label": 0.3125091067856147
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_219.jpg"
+    ],
+    "label": 0.7813445390969139
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_143.jpg"
+    ],
+    "label": 0.6468425707159302
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_071.jpg"
+    ],
+    "label": 0.7544441454652732
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_002.jpg"
+    ],
+    "label": 0.04350517002364733
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_090.jpg"
+    ],
+    "label": 0.35093824054510164
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_127.jpg"
+    ],
+    "label": 0.6660571378184533
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_071.jpg"
+    ],
+    "label": 0.2894516265299226
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_049.jpg"
+    ],
+    "label": 0.79287327922476
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_163.jpg"
+    ],
+    "label": 0.7890303658488114
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_277.jpg"
+    ],
+    "label": 0.8005591059766574
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_112.jpg"
+    ],
+    "label": 0.6968004448260428
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_132.jpg"
+    ],
+    "label": 0.8082449327285547
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_235.jpg"
+    ],
+    "label": 0.79287327922476
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_036.jpg"
+    ],
+    "label": 0.7121720983298375
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_179.jpg"
+    ],
+    "label": 0.5161835159336748
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_141.jpg"
+    ],
+    "label": 0.45853981507166486
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_297.jpg"
+    ],
+    "label": 0.6353138305880841
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_141.jpg"
+    ],
+    "label": 0.44316816156787014
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_268.jpg"
+    ],
+    "label": 0.7659728855931192
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_190.jpg"
+    ],
+    "label": 0.5546126496931617
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_013.jpg"
+    ],
+    "label": 0.27407997302612785
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_076.jpg"
+    ],
+    "label": 0.0
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_057.jpg"
+    ],
+    "label": 0.0
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_298.jpg"
+    ],
+    "label": 0.7621299722171705
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_016.jpg"
+    ],
+    "label": 0.8313024129842468
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_298.jpg"
+    ],
+    "label": 0.8697315469665134
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_263.jpg"
+    ],
+    "label": 0.7390724919614784
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_243.jpg"
+    ],
+    "label": 0.7198579250817349
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_204.jpg"
+    ],
+    "label": 0.7736587123450166
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_117.jpg"
+    ],
+    "label": 0.7659728855931192
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_110.jpg"
+    ],
+    "label": 0.8851032004703081
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_177.jpg"
+    ],
+    "label": 0.5622984764450591
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_104.jpg"
+    ],
+    "label": 0.8274594996082981
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_047.jpg"
+    ],
+    "label": 0.19337879190842577
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_184.jpg"
+    ],
+    "label": 0.6814287913222481
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_141.jpg"
+    ],
+    "label": 0.6276280038361868
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_085.jpg"
+    ],
+    "label": 0.08962013075781121
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_135.jpg"
+    ],
+    "label": 0.6583713110665559
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_058.jpg"
+    ],
+    "label": 0.6891146180741453
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_081.jpg"
+    ],
+    "label": 0.49696894905393135
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_094.jpg"
+    ],
+    "label": 0.6660571378184533
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_260.jpg"
+    ],
+    "label": 0.16647839827678498
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_060.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_247.jpg"
+    ],
+    "label": 0.5815130433248026
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_105.jpg"
+    ],
+    "label": 0.7160150117057862
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_065.jpg"
+    ],
+    "label": 0.36630989404889636
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_188.jpg"
+    ],
+    "label": 0.4623827286703932
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_036.jpg"
+    ],
+    "label": 0.3470953271691529
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_156.jpg"
+    ],
+    "label": 0.4739114687982393
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_192.jpg"
+    ],
+    "label": 0.2548654059236048
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_077.jpg"
+    ],
+    "label": 0.6160992637083407
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_239.jpg"
+    ],
+    "label": 0.7890303658488114
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_005.jpg"
+    ],
+    "label": 0.7621299722171705
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_276.jpg"
+    ],
+    "label": 0.6968004448260428
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_008.jpg"
+    ],
+    "label": 0.612256350332392
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_000.jpg"
+    ],
+    "label": 0.731386665209581
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_153.jpg"
+    ],
+    "label": 0.7352295785855296
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_008.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_272.jpg"
+    ],
+    "label": 0.6660571378184533
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_012.jpg"
+    ],
+    "label": 0.6660571378184533
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_188.jpg"
+    ],
+    "label": 0.669900051194402
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_125.jpg"
+    ],
+    "label": 0.8351453263601956
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_217.jpg"
+    ],
+    "label": 0.8466740667108212
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_122.jpg"
+    ],
+    "label": 0.669900051194402
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_293.jpg"
+    ],
+    "label": 0.7506012320893244
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_196.jpg"
+    ],
+    "label": 0.49312603567798263
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_295.jpg"
+    ],
+    "label": 0.5930417834526486
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_097.jpg"
+    ],
+    "label": 0.5238693426855722
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_251.jpg"
+    ],
+    "label": 0.7237008384576836
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_138.jpg"
+    ],
+    "label": 0.7275437518336323
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_262.jpg"
+    ],
+    "label": 0.731386665209581
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_002.jpg"
+    ],
+    "label": 0.8351453263601956
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_280.jpg"
+    ],
+    "label": 0.20106461866032316
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_104.jpg"
+    ],
+    "label": 0.815930759480452
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_241.jpg"
+    ],
+    "label": 0.03197642989580126
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_274.jpg"
+    ],
+    "label": 0.08962013075781121
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_271.jpg"
+    ],
+    "label": 0.1587925715248876
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_208.jpg"
+    ],
+    "label": 0.370152807424845
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_161.jpg"
+    ],
+    "label": 0.7659728855931192
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_108.jpg"
+    ],
+    "label": 0.912003594101949
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_131.jpg"
+    ],
+    "label": 0.2164362721641179
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_049.jpg"
+    ],
+    "label": 0.550769736317213
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_229.jpg"
+    ],
+    "label": 0.17800713840463103
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_144.jpg"
+    ],
+    "label": 0.79287327922476
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_122.jpg"
+    ],
+    "label": 0.804402019352606
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_009.jpg"
+    ],
+    "label": 0.7621299722171705
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_199.jpg"
+    ],
+    "label": 0.6276280038361868
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_136.jpg"
+    ],
+    "label": 0.7083291849538889
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_239.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_217.jpg"
+    ],
+    "label": 0.6353138305880841
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_072.jpg"
+    ],
+    "label": 0.43548233481597276
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_111.jpg"
+    ],
+    "label": 0.6045705235804946
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_079.jpg"
+    ],
+    "label": 0.05503391015149339
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_114.jpg"
+    ],
+    "label": 0.5392409961893669
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_105.jpg"
+    ],
+    "label": 0.5277122560615208
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_110.jpg"
+    ],
+    "label": 0.05119099677554471
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_218.jpg"
+    ],
+    "label": 0.7506012320893244
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_113.jpg"
+    ],
+    "label": 0.5930417834526486
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_292.jpg"
+    ],
+    "label": 0.22412209891601526
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_272.jpg"
+    ],
+    "label": 0.5200264293096235
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_117.jpg"
+    ],
+    "label": 0.7006433582019914
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_192.jpg"
+    ],
+    "label": 0.8197736728564008
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_205.jpg"
+    ],
+    "label": 0.5277122560615208
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_063.jpg"
+    ],
+    "label": 0.7429154053374271
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_268.jpg"
+    ],
+    "label": 0.3355665870413069
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_273.jpg"
+    ],
+    "label": 0.5469268229412644
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_034.jpg"
+    ],
+    "label": 0.7967161926007087
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_076.jpg"
+    ],
+    "label": 0.45853981507166486
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_012.jpg"
+    ],
+    "label": 0.6891146180741453
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_221.jpg"
+    ],
+    "label": 0.6929575314500941
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_075.jpg"
+    ],
+    "label": 0.6429996573399815
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_262.jpg"
+    ],
+    "label": 0.7813445390969139
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_256.jpg"
+    ],
+    "label": 0.815930759480452
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_119.jpg"
+    ],
+    "label": 0.6775858779462994
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_064.jpg"
+    ],
+    "label": 0.4393252481919214
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_027.jpg"
+    ],
+    "label": 0.6084134369564433
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_299.jpg"
+    ],
+    "label": 0.7198579250817349
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_043.jpg"
+    ],
+    "label": 0.7198579250817349
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_026.jpg"
+    ],
+    "label": 0.6545283976906072
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_187.jpg"
+    ],
+    "label": 0.20106461866032316
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_284.jpg"
+    ],
+    "label": 0.10499178426160596
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_203.jpg"
+    ],
+    "label": 0.6353138305880841
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_197.jpg"
+    ],
+    "label": 0.03197642989580126
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_282.jpg"
+    ],
+    "label": 0.4739114687982393
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_299.jpg"
+    ],
+    "label": 0.79287327922476
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_151.jpg"
+    ],
+    "label": 0.6968004448260428
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_192.jpg"
+    ],
+    "label": 0.6968004448260428
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_014.jpg"
+    ],
+    "label": 0.7237008384576836
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_179.jpg"
+    ],
+    "label": 0.6314709172121354
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_023.jpg"
+    ],
+    "label": 0.5968846968285972
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_068.jpg"
+    ],
+    "label": 0.6545283976906072
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_219.jpg"
+    ],
+    "label": 0.5123406025577261
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_114.jpg"
+    ],
+    "label": 0.7621299722171705
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_099.jpg"
+    ],
+    "label": 0.7967161926007087
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_177.jpg"
+    ],
+    "label": 0.19337879190842577
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_195.jpg"
+    ],
+    "label": 0.550769736317213
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_090.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_224.jpg"
+    ],
+    "label": 0.862045720214616
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_288.jpg"
+    ],
+    "label": 0.6468425707159302
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_102.jpg"
+    ],
+    "label": 0.7467583187133757
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_074.jpg"
+    ],
+    "label": 0.6160992637083407
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_084.jpg"
+    ],
+    "label": 0.6506854840918789
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_124.jpg"
+    ],
+    "label": 0.5661413898210078
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_194.jpg"
+    ],
+    "label": 0.7659728855931192
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_291.jpg"
+    ],
+    "label": 0.4047390278083833
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_046.jpg"
+    ],
+    "label": 0.10883469763755466
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_252.jpg"
+    ],
+    "label": 0.4546969016957162
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_normal_209.jpg"
+    ],
+    "label": 0.79287327922476
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_249.jpg"
+    ],
+    "label": 0.815930759480452
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_177.jpg"
+    ],
+    "label": 0.8543598934627187
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_063.jpg"
+    ],
+    "label": 0.3125091067856147
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_026.jpg"
+    ],
+    "label": 0.22796501229196395
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_253.jpg"
+    ],
+    "label": 0.4277965080640754
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_031.jpg"
+    ],
+    "label": 0.6353138305880841
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_057.jpg"
+    ],
+    "label": 0.6160992637083407
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_012.jpg"
+    ],
+    "label": 0.5815130433248026
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_236.jpg"
+    ],
+    "label": 0.7121720983298375
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_150.jpg"
+    ],
+    "label": 0.7775016257209653
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_190.jpg"
+    ],
+    "label": 0.8120878461045034
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_279.jpg"
+    ],
+    "label": 0.6276280038361868
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_250.jpg"
+    ],
+    "label": 0.7044862715779401
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/glide_normal_224.jpg"
+    ],
+    "label": 0.1587925715248876
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_216.jpg"
+    ],
+    "label": 0.5238693426855722
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_108.jpg"
+    ],
+    "label": 0.15110674477299021
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_083.jpg"
+    ],
+    "label": 0.4546969016957162
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowcorr_287.jpg"
+    ],
+    "label": 0.5815130433248026
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_063.jpg"
+    ],
+    "label": 0.5815130433248026
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_005.jpg"
+    ],
+    "label": 0.6084134369564433
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_088.jpg"
+    ],
+    "label": 0.7429154053374271
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_122.jpg"
+    ],
+    "label": 0.25102249254765613
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_130.jpg"
+    ],
+    "label": 0.04350517002364733
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_highcorr_246.jpg"
+    ],
+    "label": 0.6314709172121354
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_036.jpg"
+    ],
+    "label": 0.6084134369564433
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_060.jpg"
+    ],
+    "label": 0.6276280038361868
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_lowstep_151.jpg"
+    ],
+    "label": 0.7506012320893244
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/xl2.2_normal_089.jpg"
+    ],
+    "label": 0.7006433582019914
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_125.jpg"
+    ],
+    "label": 0.6007276102045459
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_281.jpg"
+    ],
+    "label": 0.7967161926007087
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_024.jpg"
+    ],
+    "label": 0.6429996573399815
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_115.jpg"
+    ],
+    "label": 0.36630989404889636
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/midjourney_lowstep_240.jpg"
+    ],
+    "label": 0.5930417834526486
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/AttnGAN_normal_102.jpg"
+    ],
+    "label": 0.17800713840463103
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/DALLE2_normal_164.jpg"
+    ],
+    "label": 0.7582870588412218
+  },
+  {
+    "dataset": "agiqa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/AGIQA-3K/sd1.5_normal_237.jpg"
+    ],
+    "label": 0.49312603567798263
+  }
+]

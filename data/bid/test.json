@@ -1,0 +1,7034 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0001.JPG"
+    ],
+    "label": 0.9152404169433378
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0003.JPG"
+    ],
+    "label": 0.23893942445940303
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0004.JPG"
+    ],
+    "label": 0.46175608385797484
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0005.JPG"
+    ],
+    "label": 0.8488439523913854
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0006.JPG"
+    ],
+    "label": 0.5695605038408763
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0007.JPG"
+    ],
+    "label": 0.7481447434432603
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0008.JPG"
+    ],
+    "label": 0.6117085854212811
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0009.JPG"
+    ],
+    "label": 0.7447439478917549
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0010.JPG"
+    ],
+    "label": 0.6579515410814167
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0011.JPG"
+    ],
+    "label": 0.8544762703361225
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0012.JPG"
+    ],
+    "label": 0.8603831919033563
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0013.JPG"
+    ],
+    "label": 0.7032010035437745
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0014.JPG"
+    ],
+    "label": 0.8893606024963279
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0015.JPG"
+    ],
+    "label": 0.28054124247836293
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0016.JPG"
+    ],
+    "label": 0.7658669799867366
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0017.JPG"
+    ],
+    "label": 0.8202561593424316
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0018.JPG"
+    ],
+    "label": 0.849366456221328
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0019.JPG"
+    ],
+    "label": 0.8002662351506934
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0020.JPG"
+    ],
+    "label": 0.8711738947414458
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0021.JPG"
+    ],
+    "label": 0.325110714040908
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0022.JPG"
+    ],
+    "label": 0.8556184195531237
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0023.JPG"
+    ],
+    "label": 0.8014672580386741
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0024.JPG"
+    ],
+    "label": 0.7118064418729734
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0025.JPG"
+    ],
+    "label": 0.845533990503677
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0026.JPG"
+    ],
+    "label": 0.008780166974141421
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0027.JPG"
+    ],
+    "label": 0.7999710257433537
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0028.JPG"
+    ],
+    "label": 0.9293740929775066
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0029.JPG"
+    ],
+    "label": 0.806902979974962
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0030.JPG"
+    ],
+    "label": 0.5893603501805951
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0031.JPG"
+    ],
+    "label": 0.79852294370037
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0032.JPG"
+    ],
+    "label": 0.6098107505846365
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0033.JPG"
+    ],
+    "label": 0.5520542075120282
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0034.JPG"
+    ],
+    "label": 0.8557023145342694
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0035.JPG"
+    ],
+    "label": 0.7143970936591795
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0036.JPG"
+    ],
+    "label": 0.49549406153896614
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0037.JPG"
+    ],
+    "label": 0.34657668526934493
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0038.JPG"
+    ],
+    "label": 0.7894477775819995
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0039.JPG"
+    ],
+    "label": 0.7096937181372538
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0040.JPG"
+    ],
+    "label": 0.7077843188295242
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0041.JPG"
+    ],
+    "label": 0.24902595613995618
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0042.JPG"
+    ],
+    "label": 0.7936751174214342
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0043.JPG"
+    ],
+    "label": 0.2818337298194723
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0044.JPG"
+    ],
+    "label": 0.6868833245793792
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0045.JPG"
+    ],
+    "label": 0.5950212639083792
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0046.JPG"
+    ],
+    "label": 0.631346739428917
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0047.JPG"
+    ],
+    "label": 0.7184305709106033
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0048.JPG"
+    ],
+    "label": 0.5660215654256797
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0049.JPG"
+    ],
+    "label": 0.6993672762474594
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0050.JPG"
+    ],
+    "label": 0.6049643961474752
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0051.JPG"
+    ],
+    "label": 0.6787265877282879
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0052.JPG"
+    ],
+    "label": 0.7066863248657576
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0053.JPG"
+    ],
+    "label": 0.3762734059638188
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0054.JPG"
+    ],
+    "label": 0.6661011289867463
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0055.JPG"
+    ],
+    "label": 0.6097297992870399
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0056.JPG"
+    ],
+    "label": 0.31801096984700844
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0057.JPG"
+    ],
+    "label": 0.49122803328717357
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0058.JPG"
+    ],
+    "label": 0.7029385951816947
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0059.JPG"
+    ],
+    "label": 0.5379205314778595
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0060.JPG"
+    ],
+    "label": 0.7039087491741917
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0061.JPG"
+    ],
+    "label": 0.7207499832840827
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0062.JPG"
+    ],
+    "label": 0.6697798923705189
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0063.JPG"
+    ],
+    "label": 0.9797546061288332
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0064.JPG"
+    ],
+    "label": 0.8616472937245292
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0065.JPG"
+    ],
+    "label": 0.6591649694929252
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0066.JPG"
+    ],
+    "label": 0.6804858591750201
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0067.JPG"
+    ],
+    "label": 0.8072913359403155
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0068.JPG"
+    ],
+    "label": 0.7053231891194728
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0069.JPG"
+    ],
+    "label": 0.7653793798331604
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0070.JPG"
+    ],
+    "label": 0.519949553674495
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0071.JPG"
+    ],
+    "label": 0.3459858459284441
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0072.JPG"
+    ],
+    "label": 0.8445432307263371
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0073.JPG"
+    ],
+    "label": 0.7654086064055395
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0074.JPG"
+    ],
+    "label": 0.7985324055403489
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0075.JPG"
+    ],
+    "label": 0.7148464259266191
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0076.JPG"
+    ],
+    "label": 0.4429858959710644
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0077.JPG"
+    ],
+    "label": 0.7857517726231543
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0078.JPG"
+    ],
+    "label": 0.882042605193583
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0079.JPG"
+    ],
+    "label": 0.8696276198257928
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0080.JPG"
+    ],
+    "label": 0.443225595917195
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0081.JPG"
+    ],
+    "label": 0.6319178140374175
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0082.JPG"
+    ],
+    "label": 0.9130541011188942
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0083.JPG"
+    ],
+    "label": 0.9025798442623192
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0084.JPG"
+    ],
+    "label": 0.9609137698367475
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0085.JPG"
+    ],
+    "label": 0.8736644612869869
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0086.JPG"
+    ],
+    "label": 0.28296052982939673
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0087.JPG"
+    ],
+    "label": 0.5808036928930648
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0088.JPG"
+    ],
+    "label": 0.6598933209081853
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0089.JPG"
+    ],
+    "label": 0.8754613698305238
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0090.JPG"
+    ],
+    "label": 0.7046244848028131
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0091.JPG"
+    ],
+    "label": 0.09893573223918017
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0092.JPG"
+    ],
+    "label": 0.4535465709661127
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0093.JPG"
+    ],
+    "label": 0.680553774159757
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0094.JPG"
+    ],
+    "label": 0.6363373343599781
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0095.JPG"
+    ],
+    "label": 0.7053980427868609
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0096.JPG"
+    ],
+    "label": 0.5545117627491986
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0097.JPG"
+    ],
+    "label": 0.7264977356765615
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0098.JPG"
+    ],
+    "label": 0.35952363630705647
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0099.JPG"
+    ],
+    "label": 0.6675395389266405
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0100.JPG"
+    ],
+    "label": 0.7344768001991612
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0101.JPG"
+    ],
+    "label": 0.7976106120632993
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0102.JPG"
+    ],
+    "label": 0.3563076620298044
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0103.JPG"
+    ],
+    "label": 0.4797129740329264
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0104.JPG"
+    ],
+    "label": 0.6271086761708395
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0105.JPG"
+    ],
+    "label": 0.7314086408886896
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0106.JPG"
+    ],
+    "label": 0.26859451305796994
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0107.JPG"
+    ],
+    "label": 0.45584916229074085
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0108.JPG"
+    ],
+    "label": 0.5508910319839628
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0109.JPG"
+    ],
+    "label": 0.6073586621883428
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0110.JPG"
+    ],
+    "label": 0.8067780836872411
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0111.JPG"
+    ],
+    "label": 0.3029782087517394
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0112.JPG"
+    ],
+    "label": 0.6483338961375928
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0113.JPG"
+    ],
+    "label": 0.77240363957034
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0114.JPG"
+    ],
+    "label": 0.45785717499736117
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0115.JPG"
+    ],
+    "label": 0.5749182181631163
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0116.JPG"
+    ],
+    "label": 0.3282814817493723
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0117.JPG"
+    ],
+    "label": 0.8024828288630695
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0118.JPG"
+    ],
+    "label": 0.7946726056183144
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0119.JPG"
+    ],
+    "label": 0.4722473720265116
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0120.JPG"
+    ],
+    "label": 0.4955607149450393
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0121.JPG"
+    ],
+    "label": 0.47886182896105217
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0122.JPG"
+    ],
+    "label": 0.6305298672440772
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0123.JPG"
+    ],
+    "label": 0.4220115198953058
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0124.JPG"
+    ],
+    "label": 0.9721924933546343
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0125.JPG"
+    ],
+    "label": 0.7525455503489737
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0126.JPG"
+    ],
+    "label": 0.7503853071502494
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0127.JPG"
+    ],
+    "label": 0.3960253123143114
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0128.JPG"
+    ],
+    "label": 0.455690413642207
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0129.JPG"
+    ],
+    "label": 0.6689932980736115
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0130.JPG"
+    ],
+    "label": 0.6367446140052894
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0131.JPG"
+    ],
+    "label": 0.7572533413962227
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0132.JPG"
+    ],
+    "label": 0.5100337556397823
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0133.JPG"
+    ],
+    "label": 0.8286174822001764
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0134.JPG"
+    ],
+    "label": 0.6883171087308393
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0135.JPG"
+    ],
+    "label": 0.4442142530634284
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0136.JPG"
+    ],
+    "label": 0.35338584584433885
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0137.JPG"
+    ],
+    "label": 0.36113635436567193
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0138.JPG"
+    ],
+    "label": 0.5835730683233157
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0139.JPG"
+    ],
+    "label": 0.7828747424802552
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0140.JPG"
+    ],
+    "label": 0.4400346429501092
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0141.JPG"
+    ],
+    "label": 0.7293451187208602
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0142.JPG"
+    ],
+    "label": 0.6774927637950473
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0143.JPG"
+    ],
+    "label": 0.2275124654485144
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0144.JPG"
+    ],
+    "label": 0.20061224412556408
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0145.JPG"
+    ],
+    "label": 0.10140674431543167
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0146.JPG"
+    ],
+    "label": 0.7455595584979308
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0147.JPG"
+    ],
+    "label": 0.8335346953056239
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0148.JPG"
+    ],
+    "label": 0.2524097203794997
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0149.JPG"
+    ],
+    "label": 0.8318338770036499
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0150.JPG"
+    ],
+    "label": 0.28959201807589907
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0151.JPG"
+    ],
+    "label": 0.9349420704103873
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0152.JPG"
+    ],
+    "label": 0.5937535876143253
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0153.JPG"
+    ],
+    "label": 0.5716856331001235
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0154.JPG"
+    ],
+    "label": 0.3222315812669026
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0155.JPG"
+    ],
+    "label": 0.8168183574834533
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0156.JPG"
+    ],
+    "label": 0.44826055636460127
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0157.JPG"
+    ],
+    "label": 0.43461490101023015
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0158.JPG"
+    ],
+    "label": 0.23760046897084203
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0159.JPG"
+    ],
+    "label": 0.7366069757730639
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0160.JPG"
+    ],
+    "label": 0.4594492872711338
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0161.JPG"
+    ],
+    "label": 0.9073666942391694
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0162.JPG"
+    ],
+    "label": 0.8172159650256753
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0163.JPG"
+    ],
+    "label": 0.8368415032466727
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0164.JPG"
+    ],
+    "label": 0.8389948077627458
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0165.JPG"
+    ],
+    "label": 0.8473834648248739
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0166.JPG"
+    ],
+    "label": 0.7941231881102099
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0167.JPG"
+    ],
+    "label": 0.8275701616460742
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0168.JPG"
+    ],
+    "label": 0.6685759257989893
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0169.JPG"
+    ],
+    "label": 0.3861616595310376
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0170.JPG"
+    ],
+    "label": 0.8438634500896351
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0171.JPG"
+    ],
+    "label": 0.7723050261714495
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0172.JPG"
+    ],
+    "label": 0.8327188744363371
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0173.JPG"
+    ],
+    "label": 0.9001410024419958
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0174.JPG"
+    ],
+    "label": 0.8219498286986439
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0175.JPG"
+    ],
+    "label": 0.7742520625759838
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0176.JPG"
+    ],
+    "label": 0.8534089747865093
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0177.JPG"
+    ],
+    "label": 0.2980273535485895
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0178.JPG"
+    ],
+    "label": 0.6129321064621003
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0179.JPG"
+    ],
+    "label": 0.5714017779007584
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0180.JPG"
+    ],
+    "label": 0.7802880856931513
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0181.JPG"
+    ],
+    "label": 0.25269294478953297
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0182.JPG"
+    ],
+    "label": 0.11994143751842432
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0183.JPG"
+    ],
+    "label": 0.20564657378363843
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0184.JPG"
+    ],
+    "label": 0.7637538357247958
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0185.JPG"
+    ],
+    "label": 0.13965002966812493
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0186.JPG"
+    ],
+    "label": 0.49214351887090396
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0187.JPG"
+    ],
+    "label": 0.24487094681058197
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0188.JPG"
+    ],
+    "label": 0.7104405727062502
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0189.JPG"
+    ],
+    "label": 0.789375447071939
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0190.JPG"
+    ],
+    "label": 0.5228900832768076
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0191.JPG"
+    ],
+    "label": 0.1577948950639894
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0192.JPG"
+    ],
+    "label": 0.5228463485497943
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0193.JPG"
+    ],
+    "label": 0.8071094583496111
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0194.JPG"
+    ],
+    "label": 0.23153521928129547
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0195.JPG"
+    ],
+    "label": 0.18629416734336346
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0196.JPG"
+    ],
+    "label": 0.13298048379859653
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0197.JPG"
+    ],
+    "label": 0.5347047674637181
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0198.JPG"
+    ],
+    "label": 0.6904748287722359
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0199.JPG"
+    ],
+    "label": 0.793352573809711
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0200.JPG"
+    ],
+    "label": 0.6826614515808211
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0201.JPG"
+    ],
+    "label": 0.7935172098253428
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0202.JPG"
+    ],
+    "label": 0.5201112460065779
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0203.JPG"
+    ],
+    "label": 0.07642328150908359
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0204.JPG"
+    ],
+    "label": 0.9314952272376515
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0205.JPG"
+    ],
+    "label": 0.9180678249921257
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0206.JPG"
+    ],
+    "label": 0.46263288102934724
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0207.JPG"
+    ],
+    "label": 0.1875652078471875
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0208.JPG"
+    ],
+    "label": 0.16876221891501714
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0209.JPG"
+    ],
+    "label": 0.4332793097314393
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0210.JPG"
+    ],
+    "label": 0.0231329371695978
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0211.JPG"
+    ],
+    "label": 0.15582893497949724
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0212.JPG"
+    ],
+    "label": 0.0
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0213.JPG"
+    ],
+    "label": 0.6950032653861082
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0214.JPG"
+    ],
+    "label": 0.37525152724610417
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0215.JPG"
+    ],
+    "label": 0.1979473694613017
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0216.JPG"
+    ],
+    "label": 0.03025454872700405
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0217.JPG"
+    ],
+    "label": 0.030646058639017353
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0218.JPG"
+    ],
+    "label": 0.14405672394093627
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0219.JPG"
+    ],
+    "label": 0.0439609701203504
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0220.JPG"
+    ],
+    "label": 0.33521553861208686
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0221.JPG"
+    ],
+    "label": 0.2004478183730429
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0222.JPG"
+    ],
+    "label": 0.35009880263569015
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0223.JPG"
+    ],
+    "label": 0.45813030677808375
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0224.JPG"
+    ],
+    "label": 0.2329736292211897
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0225.JPG"
+    ],
+    "label": 0.6471526379820124
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0226.JPG"
+    ],
+    "label": 0.34973336534939636
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0227.JPG"
+    ],
+    "label": 0.3238796235281056
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0228.JPG"
+    ],
+    "label": 0.5279248334611032
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0229.JPG"
+    ],
+    "label": 0.588162481239274
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0230.JPG"
+    ],
+    "label": 0.4631894474832136
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0231.JPG"
+    ],
+    "label": 0.7897398330426797
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0232.JPG"
+    ],
+    "label": 0.5412122004749423
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0233.JPG"
+    ],
+    "label": 0.12422449708217882
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0234.JPG"
+    ],
+    "label": 0.9359576412347828
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0235.JPG"
+    ],
+    "label": 0.39983696198400903
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0236.JPG"
+    ],
+    "label": 0.29725905214230774
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0237.JPG"
+    ],
+    "label": 0.823089034232096
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0238.JPG"
+    ],
+    "label": 0.46341947532625477
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0239.JPG"
+    ],
+    "label": 0.0838571337857915
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0240.JPG"
+    ],
+    "label": 0.359332507139484
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0241.JPG"
+    ],
+    "label": 0.3251580232408022
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0242.JPG"
+    ],
+    "label": 0.3313315584323287
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0243.JPG"
+    ],
+    "label": 0.3216314903491335
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0244.JPG"
+    ],
+    "label": 0.4205499810132411
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0245.JPG"
+    ],
+    "label": 0.5967805353551112
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0246.JPG"
+    ],
+    "label": 0.0268556455434944
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0247.JPG"
+    ],
+    "label": 0.517154526144746
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0248.JPG"
+    ],
+    "label": 0.506707813755665
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0249.JPG"
+    ],
+    "label": 0.7133354752135538
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0250.JPG"
+    ],
+    "label": 0.12673545914945208
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0251.JPG"
+    ],
+    "label": 0.3696383432444355
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0252.JPG"
+    ],
+    "label": 0.05840415345338235
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0253.JPG"
+    ],
+    "label": 0.16174048233516528
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0254.JPG"
+    ],
+    "label": 0.039347587209779086
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0255.JPG"
+    ],
+    "label": 0.02364555863334024
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0256.JPG"
+    ],
+    "label": 0.14654539811848158
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0257.JPG"
+    ],
+    "label": 0.10765345106946125
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0258.JPG"
+    ],
+    "label": 0.14183277101968778
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0259.JPG"
+    ],
+    "label": 0.18400271996359926
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0260.JPG"
+    ],
+    "label": 0.9670450421430353
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0261.JPG"
+    ],
+    "label": 1.0
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0262.JPG"
+    ],
+    "label": 0.0697768645817257
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0263.JPG"
+    ],
+    "label": 0.43168951035188374
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0264.JPG"
+    ],
+    "label": 0.4043550957054601
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0265.JPG"
+    ],
+    "label": 0.21869466137756818
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0266.JPG"
+    ],
+    "label": 0.7666954166426616
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0267.JPG"
+    ],
+    "label": 0.6444654754280221
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0268.JPG"
+    ],
+    "label": 0.790429916571803
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0269.JPG"
+    ],
+    "label": 0.5254195484978172
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0270.JPG"
+    ],
+    "label": 0.9440777923046224
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0271.JPG"
+    ],
+    "label": 0.5686849682481676
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0272.JPG"
+    ],
+    "label": 0.863680748267537
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0273.JPG"
+    ],
+    "label": 0.28728858569882837
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0274.JPG"
+    ],
+    "label": 0.2649617972954277
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0275.JPG"
+    ],
+    "label": 0.9454154862145197
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0276.JPG"
+    ],
+    "label": 0.9752684324001997
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0277.JPG"
+    ],
+    "label": 0.6841112157286899
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0278.JPG"
+    ],
+    "label": 0.75700964645099
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0279.JPG"
+    ],
+    "label": 0.1343980776905373
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0280.JPG"
+    ],
+    "label": 0.47056463635205276
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0281.JPG"
+    ],
+    "label": 0.90113323406111
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0282.JPG"
+    ],
+    "label": 0.9079850780475641
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0283.JPG"
+    ],
+    "label": 0.7834134365697172
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0284.JPG"
+    ],
+    "label": 0.933759550676143
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0285.JPG"
+    ],
+    "label": 0.7522665312011533
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0286.JPG"
+    ],
+    "label": 0.32228414704456276
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0287.JPG"
+    ],
+    "label": 0.2930634620325799
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0288.JPG"
+    ],
+    "label": 0.20093646984217228
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0289.JPG"
+    ],
+    "label": 0.4207331201826093
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0290.JPG"
+    ],
+    "label": 0.3917536069585315
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0291.JPG"
+    ],
+    "label": 0.4547812359517959
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0292.JPG"
+    ],
+    "label": 0.1965457555657697
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0293.JPG"
+    ],
+    "label": 0.8634357917436406
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0294.JPG"
+    ],
+    "label": 0.9134304720869413
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0295.JPG"
+    ],
+    "label": 0.9001914655885496
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0296.JPG"
+    ],
+    "label": 0.5061310620431771
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0297.JPG"
+    ],
+    "label": 0.6642251615136084
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0298.JPG"
+    ],
+    "label": 0.3832718033383895
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0299.JPG"
+    ],
+    "label": 0.3384691499861437
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0300.JPG"
+    ],
+    "label": 0.26207593610188173
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0301.JPG"
+    ],
+    "label": 0.8173627286769026
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0302.JPG"
+    ],
+    "label": 0.6449272132189895
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0303.JPG"
+    ],
+    "label": 0.8934838620959952
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0304.JPG"
+    ],
+    "label": 0.1715782727558303
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0305.JPG"
+    ],
+    "label": 0.003935284378754508
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0306.JPG"
+    ],
+    "label": 0.7685162951808115
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0307.JPG"
+    ],
+    "label": 0.6928848645464015
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0308.JPG"
+    ],
+    "label": 0.5517543723162542
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0309.JPG"
+    ],
+    "label": 0.5201753762553234
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0310.JPG"
+    ],
+    "label": 0.9845250555830534
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0311.JPG"
+    ],
+    "label": 0.8599445830545596
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0312.JPG"
+    ],
+    "label": 0.6900862625437716
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0313.JPG"
+    ],
+    "label": 0.6577091077148479
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0314.JPG"
+    ],
+    "label": 0.7859283936360926
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0315.JPG"
+    ],
+    "label": 0.909004433607951
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0316.JPG"
+    ],
+    "label": 0.9074568971136342
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0317.JPG"
+    ],
+    "label": 0.845631132060793
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0318.JPG"
+    ],
+    "label": 0.05885012151105164
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0319.JPG"
+    ],
+    "label": 0.7653793798331604
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0320.JPG"
+    ],
+    "label": 0.7861230972765461
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0321.JPG"
+    ],
+    "label": 0.8313025421230602
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0322.JPG"
+    ],
+    "label": 0.712256825455966
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0323.JPG"
+    ],
+    "label": 0.8261979845860319
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0324.JPG"
+    ],
+    "label": 0.6722326115561447
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0325.JPG"
+    ],
+    "label": 0.9185196804168929
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0326.JPG"
+    ],
+    "label": 0.9159721325683682
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0327.JPG"
+    ],
+    "label": 0.9100679444215726
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0328.JPG"
+    ],
+    "label": 0.583288372071508
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0329.JPG"
+    ],
+    "label": 0.19102866180566389
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0330.JPG"
+    ],
+    "label": 0.8109408727517092
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0331.JPG"
+    ],
+    "label": 0.9689548619769864
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0332.JPG"
+    ],
+    "label": 0.9261921813241781
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0333.JPG"
+    ],
+    "label": 0.9008451735995321
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0334.JPG"
+    ],
+    "label": 0.9495917321180686
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0335.JPG"
+    ],
+    "label": 0.5711450466426659
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0336.JPG"
+    ],
+    "label": 0.65062303062314
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0337.JPG"
+    ],
+    "label": 0.8517335983209229
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0338.JPG"
+    ],
+    "label": 0.9187680011505598
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0339.JPG"
+    ],
+    "label": 0.9008617843852726
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0340.JPG"
+    ],
+    "label": 0.7271979118349956
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0341.JPG"
+    ],
+    "label": 0.816926853248544
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0342.JPG"
+    ],
+    "label": 0.8349691102464157
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0343.JPG"
+    ],
+    "label": 0.3657509988549071
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0344.JPG"
+    ],
+    "label": 0.7315812669025258
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0345.JPG"
+    ],
+    "label": 0.7181023501948929
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0347.JPG"
+    ],
+    "label": 0.5801295893603502
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0348.JPG"
+    ],
+    "label": 0.8175414523209473
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0349.JPG"
+    ],
+    "label": 0.934716247829559
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0350.JPG"
+    ],
+    "label": 0.8142994054179757
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0351.JPG"
+    ],
+    "label": 0.9068364106741329
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0352.JPG"
+    ],
+    "label": 0.9142870839996923
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0353.JPG"
+    ],
+    "label": 0.8076700198025798
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0354.JPG"
+    ],
+    "label": 0.8486936142672773
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0355.JPG"
+    ],
+    "label": 0.923805905281515
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0356.JPG"
+    ],
+    "label": 0.89438441899887
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0357.JPG"
+    ],
+    "label": 0.8430169308061951
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0358.JPG"
+    ],
+    "label": 0.10913412389459426
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0359.JPG"
+    ],
+    "label": 0.9619608801277391
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0360.JPG"
+    ],
+    "label": 0.9691134003624096
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0361.JPG"
+    ],
+    "label": 0.9131335805747164
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0362.JPG"
+    ],
+    "label": 0.8583760202491787
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0363.JPG"
+    ],
+    "label": 0.7970025311473259
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0364.JPG"
+    ],
+    "label": 0.7473720265116551
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0365.JPG"
+    ],
+    "label": 0.6430131881228256
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0366.JPG"
+    ],
+    "label": 0.9421011088014877
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0367.JPG"
+    ],
+    "label": 0.9036544990208047
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0368.JPG"
+    ],
+    "label": 0.8111107653451068
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0369.JPG"
+    ],
+    "label": 0.5641489621623123
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0370.JPG"
+    ],
+    "label": 0.7770401514230818
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0371.JPG"
+    ],
+    "label": 0.8297793961495777
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0372.JPG"
+    ],
+    "label": 0.9101751786079992
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0373.JPG"
+    ],
+    "label": 0.8951867830290756
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0374.JPG"
+    ],
+    "label": 0.8983655407357444
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0375.JPG"
+    ],
+    "label": 0.7828791580055787
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0376.JPG"
+    ],
+    "label": 0.5964460067460816
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0377.JPG"
+    ],
+    "label": 0.5772594979001023
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0378.JPG"
+    ],
+    "label": 0.9462109115620742
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0379.JPG"
+    ],
+    "label": 0.9344117868453511
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0380.JPG"
+    ],
+    "label": 0.42095095276523326
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0381.JPG"
+    ],
+    "label": 0.8571209597417633
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0382.JPG"
+    ],
+    "label": 0.8121648143187495
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0383.JPG"
+    ],
+    "label": 0.6800445169057849
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0384.JPG"
+    ],
+    "label": 0.8200139362389733
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0385.JPG"
+    ],
+    "label": 0.6449808303122029
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0386.JPG"
+    ],
+    "label": 0.8060070488605212
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0387.JPG"
+    ],
+    "label": 0.7863262114414251
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0388.JPG"
+    ],
+    "label": 0.6631843591159361
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0389.JPG"
+    ],
+    "label": 0.3141250972992544
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0390.JPG"
+    ],
+    "label": 0.6200143988178167
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0391.JPG"
+    ],
+    "label": 0.6936201546443127
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0392.JPG"
+    ],
+    "label": 0.12435380889522295
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0393.JPG"
+    ],
+    "label": 0.15080848268672523
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0394.JPG"
+    ],
+    "label": 0.5826491722151598
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0395.JPG"
+    ],
+    "label": 0.9647567487099308
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0396.JPG"
+    ],
+    "label": 0.7308497615406062
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0397.JPG"
+    ],
+    "label": 0.9498627612676847
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0398.JPG"
+    ],
+    "label": 0.626388314753784
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0399.JPG"
+    ],
+    "label": 0.029771994888083256
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0400.JPG"
+    ],
+    "label": 0.2668993718599833
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0401.JPG"
+    ],
+    "label": 0.28024981780701463
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0402.JPG"
+    ],
+    "label": 0.35467980502722274
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0403.JPG"
+    ],
+    "label": 0.5625187922655135
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0404.JPG"
+    ],
+    "label": 0.9574797527137608
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0405.JPG"
+    ],
+    "label": 0.6517647593139199
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0406.JPG"
+    ],
+    "label": 0.5239998519747702
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0407.JPG"
+    ],
+    "label": 0.5893382725539777
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0408.JPG"
+    ],
+    "label": 0.7298495399232876
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0409.JPG"
+    ],
+    "label": 0.7590382649424531
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0410.JPG"
+    ],
+    "label": 0.6405789720909363
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0411.JPG"
+    ],
+    "label": 0.8803922500381628
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0412.JPG"
+    ],
+    "label": 0.6121585484780525
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0414.JPG"
+    ],
+    "label": 0.5417622487723788
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0415.JPG"
+    ],
+    "label": 0.4199723882483107
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0416.JPG"
+    ],
+    "label": 0.26636908829494704
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0417.JPG"
+    ],
+    "label": 0.3202357638206994
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0418.JPG"
+    ],
+    "label": 0.14226948750048884
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0419.JPG"
+    ],
+    "label": 0.0747420176763992
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0420.JPG"
+    ],
+    "label": 0.26431881270308794
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0421.JPG"
+    ],
+    "label": 0.07928685481290157
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0422.JPG"
+    ],
+    "label": 0.7395344690625166
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0423.JPG"
+    ],
+    "label": 0.9531170034310735
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0424.JPG"
+    ],
+    "label": 0.5229962661476812
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0425.JPG"
+    ],
+    "label": 0.7949970415980333
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0426.JPG"
+    ],
+    "label": 0.8746074913382113
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0427.JPG"
+    ],
+    "label": 0.22351662529389524
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0428.JPG"
+    ],
+    "label": 0.07821892847395662
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0429.JPG"
+    ],
+    "label": 0.36026502403517624
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0430.JPG"
+    ],
+    "label": 0.19473560044626242
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0431.JPG"
+    ],
+    "label": 0.8366331325040277
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0432.JPG"
+    ],
+    "label": 0.7431488919344332
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0433.JPG"
+    ],
+    "label": 0.2462923254385142
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0434.JPG"
+    ],
+    "label": 0.6332277532167102
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0435.JPG"
+    ],
+    "label": 0.6361325380902138
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0436.JPG"
+    ],
+    "label": 0.14856350345441263
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0437.JPG"
+    ],
+    "label": 0.36641942528363447
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0438.JPG"
+    ],
+    "label": 0.13275508174398953
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0440.JPG"
+    ],
+    "label": 0.5850957937705769
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0441.JPG"
+    ],
+    "label": 0.9923729159246132
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0442.JPG"
+    ],
+    "label": 0.8311122540079303
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0443.JPG"
+    ],
+    "label": 0.9956330454550999
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0444.JPG"
+    ],
+    "label": 0.42585618087337407
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0445.JPG"
+    ],
+    "label": 0.30650474164340813
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0446.JPG"
+    ],
+    "label": 0.2144086581302647
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0447.JPG"
+    ],
+    "label": 0.8681511522628725
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0448.JPG"
+    ],
+    "label": 0.2627012585929277
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0449.JPG"
+    ],
+    "label": 0.8108229151466396
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0450.JPG"
+    ],
+    "label": 0.7758164201191519
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0451.JPG"
+    ],
+    "label": 0.5093340000075696
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0452.JPG"
+    ],
+    "label": 0.2879786692279517
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0453.JPG"
+    ],
+    "label": 0.1284882124397544
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0454.JPG"
+    ],
+    "label": 0.711917881321613
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0455.JPG"
+    ],
+    "label": 0.4601206573834101
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0456.JPG"
+    ],
+    "label": 0.6343032490276382
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0457.JPG"
+    ],
+    "label": 0.13528749064854817
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0458.JPG"
+    ],
+    "label": 0.6766979692368248
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0459.JPG"
+    ],
+    "label": 0.20657803936377747
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0460.JPG"
+    ],
+    "label": 0.22155886547071815
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0461.JPG"
+    ],
+    "label": 0.6971035835982999
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0462.JPG"
+    ],
+    "label": 0.827975969449611
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0463.JPG"
+    ],
+    "label": 0.8559207779062251
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0464.JPG"
+    ],
+    "label": 0.23614208403543696
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0465.JPG"
+    ],
+    "label": 0.21479764488495035
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0466.JPG"
+    ],
+    "label": 0.9885986930886096
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0467.JPG"
+    ],
+    "label": 0.3660651319422046
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0468.JPG"
+    ],
+    "label": 0.3273693603754122
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0469.JPG"
+    ],
+    "label": 0.752751397934291
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0470.JPG"
+    ],
+    "label": 0.31555425566228046
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0471.JPG"
+    ],
+    "label": 0.6492990038154345
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0472.JPG"
+    ],
+    "label": 0.640485405006701
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0473.JPG"
+    ],
+    "label": 0.9424226010976575
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0474.JPG"
+    ],
+    "label": 0.29301657335890696
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0475.JPG"
+    ],
+    "label": 0.9309502252548705
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0476.JPG"
+    ],
+    "label": 0.6255378004712416
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0477.JPG"
+    ],
+    "label": 0.7116872226892399
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0478.JPG"
+    ],
+    "label": 0.8022792941719692
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0479.JPG"
+    ],
+    "label": 0.8186960070614763
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0480.JPG"
+    ],
+    "label": 0.324308560273813
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0481.JPG"
+    ],
+    "label": 0.678278096513291
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0482.JPG"
+    ],
+    "label": 0.5369270382800814
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0483.JPG"
+    ],
+    "label": 0.16531032942762597
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0484.JPG"
+    ],
+    "label": 0.05968549684962781
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0485.JPG"
+    ],
+    "label": 0.2141548705557212
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0486.JPG"
+    ],
+    "label": 0.9169601589252695
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0487.JPG"
+    ],
+    "label": 0.4831532990492323
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0488.JPG"
+    ],
+    "label": 0.7490316332439435
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0489.JPG"
+    ],
+    "label": 0.6595436533551895
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0490.JPG"
+    ],
+    "label": 0.7300507617201709
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0491.JPG"
+    ],
+    "label": 0.16732191660712717
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0492.JPG"
+    ],
+    "label": 0.3071386849219903
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0493.JPG"
+    ],
+    "label": 0.5570065345569525
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0494.JPG"
+    ],
+    "label": 0.882633865060705
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0495.JPG"
+    ],
+    "label": 0.6995428459448446
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0496.JPG"
+    ],
+    "label": 0.6598445398665166
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0497.JPG"
+    ],
+    "label": 0.8031577734482267
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0498.JPG"
+    ],
+    "label": 0.3664894428994778
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0499.JPG"
+    ],
+    "label": 0.5555763248783733
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0500.JPG"
+    ],
+    "label": 0.7914644110761561
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0501.JPG"
+    ],
+    "label": 0.2991114701470538
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0502.JPG"
+    ],
+    "label": 0.8344508116786861
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0503.JPG"
+    ],
+    "label": 0.5163649881642896
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0504.JPG"
+    ],
+    "label": 0.6748499667574022
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0505.JPG"
+    ],
+    "label": 0.8094183575675585
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0506.JPG"
+    ],
+    "label": 0.7064924622777466
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0507.JPG"
+    ],
+    "label": 0.6752198195690196
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0508.JPG"
+    ],
+    "label": 0.15407870484652264
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0509.JPG"
+    ],
+    "label": 0.035689429610849234
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0510.JPG"
+    ],
+    "label": 0.2896140957025164
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0511.JPG"
+    ],
+    "label": 0.30681614131026724
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0512.JPG"
+    ],
+    "label": 0.4597743540401846
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0513.JPG"
+    ],
+    "label": 0.8091694060445598
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0514.JPG"
+    ],
+    "label": 0.17852452487896203
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0515.JPG"
+    ],
+    "label": 0.3510939779383534
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0516.JPG"
+    ],
+    "label": 0.05461563272585518
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0517.JPG"
+    ],
+    "label": 0.3960217378414305
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0518.JPG"
+    ],
+    "label": 0.3879390136052848
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0519.JPG"
+    ],
+    "label": 0.40717535480848605
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0520.JPG"
+    ],
+    "label": 0.4326680748688063
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0521.JPG"
+    ],
+    "label": 0.4776618573886247
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0522.JPG"
+    ],
+    "label": 0.667406862903826
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0523.JPG"
+    ],
+    "label": 0.8122409295648015
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0524.JPG"
+    ],
+    "label": 0.6954336739735901
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0525.JPG"
+    ],
+    "label": 0.8010154026139069
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0526.JPG"
+    ],
+    "label": 0.8294129075477309
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0527.JPG"
+    ],
+    "label": 0.6084112393202109
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0528.JPG"
+    ],
+    "label": 0.5382647321899786
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0529.JPG"
+    ],
+    "label": 0.7963803626029395
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0530.JPG"
+    ],
+    "label": 0.7769133627673653
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0531.JPG"
+    ],
+    "label": 0.5716639759997275
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0532.JPG"
+    ],
+    "label": 0.326955562573671
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0533.JPG"
+    ],
+    "label": 0.1395274462746213
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0534.JPG"
+    ],
+    "label": 0.26687855581202985
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0535.JPG"
+    ],
+    "label": 0.8119019854304486
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0536.JPG"
+    ],
+    "label": 0.47238593541642404
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0537.JPG"
+    ],
+    "label": 0.5679759610390867
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0538.JPG"
+    ],
+    "label": 0.5712705737197185
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0539.JPG"
+    ],
+    "label": 0.034461072518485285
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0540.JPG"
+    ],
+    "label": 0.23825207435071802
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0541.JPG"
+    ],
+    "label": 0.12981749582522595
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0542.JPG"
+    ],
+    "label": 0.48644265515209806
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0543.JPG"
+    ],
+    "label": 0.15256817465967865
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0544.JPG"
+    ],
+    "label": 0.29892223334747703
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0545.JPG"
+    ],
+    "label": 0.6329472622271153
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0546.JPG"
+    ],
+    "label": 0.3178698832997684
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0547.JPG"
+    ],
+    "label": 0.8582015018673467
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0548.JPG"
+    ],
+    "label": 0.673631702294349
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0549.JPG"
+    ],
+    "label": 0.8932571984627243
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0550.JPG"
+    ],
+    "label": 0.5196335282192018
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0551.JPG"
+    ],
+    "label": 0.37189741010516103
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0552.JPG"
+    ],
+    "label": 0.6544144950342161
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0553.JPG"
+    ],
+    "label": 0.5910596966407945
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0554.JPG"
+    ],
+    "label": 0.653751745709476
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0555.JPG"
+    ],
+    "label": 0.535318315220568
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0556.JPG"
+    ],
+    "label": 0.8019773563450889
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0557.JPG"
+    ],
+    "label": 0.5585406142121883
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0558.JPG"
+    ],
+    "label": 0.6474636171226502
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0559.JPG"
+    ],
+    "label": 0.7236619171033482
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0560.JPG"
+    ],
+    "label": 0.762923506700875
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0561.JPG"
+    ],
+    "label": 0.20340201507754715
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0562.JPG"
+    ],
+    "label": 0.8174567162873592
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0563.JPG"
+    ],
+    "label": 0.7088703277959842
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0564.JPG"
+    ],
+    "label": 0.6133198316381221
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0565.JPG"
+    ],
+    "label": 0.8410894488709502
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0566.JPG"
+    ],
+    "label": 0.6645432896000081
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0567.JPG"
+    ],
+    "label": 0.022481752315943036
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0568.JPG"
+    ],
+    "label": 0.17909770211856904
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0569.JPG"
+    ],
+    "label": 0.4817893222505049
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0570.JPG"
+    ],
+    "label": 0.6755955597477347
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0571.JPG"
+    ],
+    "label": 0.8539729004492481
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0572.JPG"
+    ],
+    "label": 0.6206081818422665
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0573.JPG"
+    ],
+    "label": 0.8267614897225494
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0574.JPG"
+    ],
+    "label": 0.5245887989476752
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0575.JPG"
+    ],
+    "label": 0.8709087529589276
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0576.JPG"
+    ],
+    "label": 0.7539780729217699
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0577.JPG"
+    ],
+    "label": 0.8903442133279057
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0578.JPG"
+    ],
+    "label": 0.8553974330238401
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0579.JPG"
+    ],
+    "label": 0.6966513076473114
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0580.JPG"
+    ],
+    "label": 0.7647786581260595
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0581.JPG"
+    ],
+    "label": 0.9181449915537309
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0582.JPG"
+    ],
+    "label": 0.8049874830370236
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0583.JPG"
+    ],
+    "label": 0.877429012019901
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0584.JPG"
+    ],
+    "label": 0.9555512194629628
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0585.JPG"
+    ],
+    "label": 0.8056819820914704
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0586.JPG"
+    ],
+    "label": 0.8419477428885863
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0587.JPG"
+    ],
+    "label": 0.966356640718797
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0588.JPG"
+    ],
+    "label": 0.8491078325952398
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0589.JPG"
+    ],
+    "label": 0.0900451771319523
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you rate the quality of this picture?\n<image>"
+      }
+    ],
+    "images": [
+      "../data/BID/ImageDatabase/DatabaseImage0590.JPG"
+    ],
+    "label": 0.4189238061155446
+  }
+]

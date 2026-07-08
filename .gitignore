@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# and outputs (keep repository code-only)
+result/
+output/
+tables/
+related_work/
+analyze_data/
+kg_outputs/
+
+# Generated quality descriptions and KG probability files
+*_description*.json
+*kg*.json
+
+# Checkpoints and model artifacts
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
